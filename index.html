@@ -1,0 +1,806 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Graphone – Discover the world's most innovative AI companies</title>
+  <meta name="description" content="Explore AI startups, unicorns, frontier labs, and emerging companies shaping the future of artificial intelligence." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- TOP NAV -->
+  <header class="top-nav">
+    <div class="nav-inner">
+      <a href="#" class="logo">
+        <span class="logo-icon">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><rect width="24" height="24" rx="6" fill="#111"/><path d="M7 17V9.5L12 7l5 2.5V17" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="12" cy="13" r="2" fill="#fff"/></svg>
+        </span>
+        <span class="logo-text">graphone</span>
+      </a>
+
+      <div class="nav-search">
+        <svg class="nav-search-icon" width="16" height="16" viewBox="0 0 24 24" fill="none"><circle cx="11" cy="11" r="8" stroke="#9CA3AF" stroke-width="2"/><path d="M21 21l-4.35-4.35" stroke="#9CA3AF" stroke-width="2" stroke-linecap="round"/></svg>
+        <input type="text" placeholder="Search companies, founders, products, investors..." />
+      </div>
+
+      <nav class="nav-links">
+        <a href="#" class="nav-link active">Companies</a>
+        <a href="#" class="nav-link">Products</a>
+        <a href="#" class="nav-link">Investors</a>
+        <a href="#" class="nav-link">Funding</a>
+        <a href="#" class="nav-link">Jobs</a>
+        <a href="#" class="nav-link">News</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="login.html" class="btn-login">Log in</a>
+        <a href="signup.html" class="btn-signup">Sign up</a>
+        <button class="nav-menu-btn">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M4 6h16M4 12h16M4 18h16" stroke="#374151" stroke-width="2" stroke-linecap="round"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section class="hero-section">
+    <div class="hero-inner">
+      <div class="hero-content">
+        <div class="hero-badge">AI COMPANIES</div>
+        <h1 class="hero-title">Discover the world's most innovative AI companies</h1>
+        <p class="hero-subtitle">Explore AI startups, unicorns, frontier labs, and emerging companies shaping the future of artificial intelligence.</p>
+
+        <div class="hero-searchbar">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><circle cx="11" cy="11" r="8" stroke="#9CA3AF" stroke-width="2"/><path d="M21 21l-4.35-4.35" stroke="#9CA3AF" stroke-width="2" stroke-linecap="round"/></svg>
+          <input type="text" placeholder="Search companies, categories, founders, investors..." />
+          <button class="hero-search-btn">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><circle cx="11" cy="11" r="8" stroke="#fff" stroke-width="2"/><path d="M21 21l-4.35-4.35" stroke="#fff" stroke-width="2" stroke-linecap="round"/></svg>
+          </button>
+        </div>
+
+        <!-- Category Filter Pills -->
+        <div class="filter-pills">
+          <button class="pill active">🤖 AI Agents</button>
+          <button class="pill">💻 AI Coding</button>
+          <button class="pill">🔍 AI Search</button>
+          <button class="pill">🎬 AI Video</button>
+          <button class="pill">🎙️ AI Voice</button>
+          <button class="pill">🏗️ AI Infrastructure</button>
+          <button class="pill">More ▾</button>
+        </div>
+      </div>
+
+      <!-- Hero Illustration -->
+      <div class="hero-illustration">
+        <div class="hero-orb hero-orb-1">
+          <svg width="54" height="54" viewBox="0 0 54 54" fill="none">
+            <circle cx="27" cy="27" r="27" fill="#FEF3F2"/>
+            <path d="M20 27l4 4 10-10" stroke="#F97066" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle cx="27" cy="15" r="3" fill="#F97066" opacity="0.3"/>
+            <circle cx="38" cy="27" r="2" fill="#F97066" opacity="0.5"/>
+          </svg>
+        </div>
+        <div class="hero-orb hero-orb-2">
+          <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+            <circle cx="24" cy="24" r="24" fill="#FFF7ED"/>
+            <path d="M16 32V24l8-8 8 8v8" stroke="#FB923C" stroke-width="2" stroke-linecap="round"/>
+            <rect x="20" y="26" width="8" height="6" rx="1" stroke="#FB923C" stroke-width="2"/>
+          </svg>
+        </div>
+        <div class="hero-search-bubble">
+          <svg width="44" height="44" viewBox="0 0 44 44" fill="none">
+            <circle cx="22" cy="22" r="22" fill="#F8F8FF"/>
+            <circle cx="20" cy="20" r="7" stroke="#7C3AED" stroke-width="2"/>
+            <path d="M25 25l5 5" stroke="#7C3AED" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <div class="hero-bars-bubble">
+          <svg width="44" height="44" viewBox="0 0 44 44" fill="none">
+            <circle cx="22" cy="22" r="22" fill="#FFF7ED"/>
+            <rect x="12" y="26" width="4" height="8" rx="1" fill="#FB923C"/>
+            <rect x="20" y="20" width="4" height="14" rx="1" fill="#FB923C" opacity="0.6"/>
+            <rect x="28" y="16" width="4" height="18" rx="1" fill="#FB923C" opacity="0.4"/>
+          </svg>
+        </div>
+        <div class="hero-dot hero-dot-1"></div>
+        <div class="hero-dot hero-dot-2"></div>
+        <div class="hero-dot hero-dot-3"></div>
+        <div class="hero-dot hero-dot-4"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MAIN CONTENT -->
+  <main class="main-content">
+
+    <!-- TRENDING AI COMPANIES -->
+    <section class="section">
+      <div class="section-header">
+        <div class="section-label">
+          <span class="section-num">1</span>
+          <span>Trending AI Companies</span>
+        </div>
+        <p class="section-desc">The most-searched, viewed and discussed AI companies right now.</p>
+        <a href="#" class="view-all">View all</a>
+      </div>
+
+      <div class="trending-grid">
+        <!-- Cursor -->
+        <div class="trending-card dark">
+          <div class="card-top-row">
+            <span class="card-category">AI Coding</span>
+          </div>
+          <div class="trending-logo cursor-logo">
+            <div class="logo-gem"></div>
+          </div>
+          <h3 class="trending-name">Cursor</h3>
+          <p class="trending-cat">AI Coding</p>
+          <p class="trending-desc">The first code editor built for developers</p>
+          <div class="trending-badge">🔥 Trending #1</div>
+          <div class="trending-stats">12.2k views (76)</div>
+        </div>
+
+        <!-- Perplexity -->
+        <div class="trending-card dark">
+          <div class="card-top-row">
+            <span class="card-category">AI Search</span>
+          </div>
+          <div class="trending-logo perplexity-logo">
+            <div class="logo-wave"></div>
+          </div>
+          <h3 class="trending-name">Perplexity</h3>
+          <p class="trending-cat">AI Search</p>
+          <p class="trending-desc">AI search engine for real-time answers.</p>
+          <div class="trending-badge">🔥 Trending #2</div>
+          <div class="trending-stats">12.2k views (76)</div>
+        </div>
+
+        <!-- Midjourney -->
+        <div class="trending-card dark">
+          <div class="card-top-row">
+            <span class="card-category">AI Image</span>
+          </div>
+          <div class="trending-logo midjourney-logo">
+            <div class="logo-wings"></div>
+          </div>
+          <h3 class="trending-name">Midjourney</h3>
+          <p class="trending-cat">AI Image</p>
+          <p class="trending-desc">Create stunning images from natural language.</p>
+          <div class="trending-badge">🔥 Trending #3</div>
+          <div class="trending-stats">13.7k views (76)</div>
+        </div>
+
+        <!-- Side list -->
+        <div class="trending-side-list">
+          <div class="side-item">
+            <div class="side-item-left">
+              <div class="side-logo runway-logo">R</div>
+              <div>
+                <div class="side-name">Runway</div>
+                <div class="side-cat">AI Video</div>
+                <div class="side-views">1.2k views (76)</div>
+              </div>
+            </div>
+            <svg class="side-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M9 18l6-6-6-6" stroke="#9CA3AF" stroke-width="2" stroke-linecap="round"/></svg>
+          </div>
+          <div class="side-divider"></div>
+          <div class="side-item">
+            <div class="side-item-left">
+              <div class="side-logo synthesis-logo">S</div>
+              <div>
+                <div class="side-name">Synthesis</div>
+                <div class="side-cat">AI Video</div>
+                <div class="side-views">6.8k views (76)</div>
+              </div>
+            </div>
+            <svg class="side-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M9 18l6-6-6-6" stroke="#9CA3AF" stroke-width="2" stroke-linecap="round"/></svg>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FASTEST GROWING + PROMO BANNER -->
+    <section class="section two-col-section">
+      <div class="left-col">
+        <div class="section-header">
+          <div class="section-label">
+            <span class="section-num">2</span>
+            <span>Fastest Growing AI Companies</span>
+          </div>
+          <p class="section-desc">Companies showing strong momentum across key growth signals.</p>
+          <a href="#" class="view-all">View all</a>
+        </div>
+
+        <div class="growing-grid">
+          <div class="growing-item">
+            <div class="growing-logo lovable-logo">L</div>
+            <span class="growing-name">Lovable</span>
+            <span class="growing-cat">AI App Builder</span>
+            <div class="growing-chart lovable-chart"></div>
+          </div>
+          <div class="growing-item">
+            <div class="growing-logo calbers-logo">C</div>
+            <span class="growing-name">Calbers</span>
+            <span class="growing-cat">AI Infrastructure</span>
+            <div class="growing-chart calbers-chart"></div>
+          </div>
+          <div class="growing-item">
+            <div class="growing-logo elevenlabs-logo">⏸</div>
+            <span class="growing-name">ElevenLabs</span>
+            <span class="growing-cat">AI Voice</span>
+            <div class="growing-chart elevenlabs-chart"></div>
+          </div>
+          <div class="growing-item">
+            <div class="growing-logo pika-logo">P</div>
+            <span class="growing-name">Pika</span>
+            <span class="growing-cat">AI Video</span>
+            <div class="growing-chart pika-chart"></div>
+          </div>
+          <div class="growing-item">
+            <div class="growing-logo mistral-logo">M</div>
+            <span class="growing-name">Mistral AI</span>
+            <span class="growing-cat">AI Models</span>
+            <div class="growing-chart mistral-chart"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Promo Banner -->
+      <div class="promo-banner">
+        <div class="promo-content">
+          <p class="promo-eyebrow">Explore tomorrow's</p>
+          <h2 class="promo-title">market leaders today.</h2>
+          <p class="promo-sub">Discover Companies ties with the Big Next growth potential across the AI landscape.</p>
+          <a href="#" class="promo-btn">Explore Growth Leaders →</a>
+        </div>
+        <div class="promo-chart">
+          <svg viewBox="0 0 160 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <polyline points="0,70 20,60 40,55 60,40 80,35 100,20 120,15 140,8 160,3" stroke="#FCD34D" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+            <polyline points="0,70 20,60 40,55 60,40 80,35 100,20 120,15 140,8 160,3" stroke="url(#chartGrad)" stroke-width="2.5" fill="none"/>
+            <defs>
+              <linearGradient id="chartGrad" x1="0" y1="0" x2="160" y2="0">
+                <stop offset="0%" stop-color="#FCD34D"/>
+                <stop offset="100%" stop-color="#F97316"/>
+              </linearGradient>
+            </defs>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- EMERGING AI STARTUPS -->
+    <section class="section">
+      <div class="section-header">
+        <div class="section-label">
+          <span class="section-num">3</span>
+          <span>Emerging AI Startups to Watch</span>
+        </div>
+        <p class="section-desc">Promising early-stage companies gaining real traction.</p>
+        <a href="#" class="view-all">View all</a>
+      </div>
+
+      <div class="emerging-grid">
+        <!-- Glean -->
+        <div class="emerging-card glean-card">
+          <div class="emerging-logo-wrap">
+            <div class="glean-ring"></div>
+          </div>
+          <div class="emerging-info">
+            <div class="emerging-name">Glean</div>
+            <div class="emerging-cat">AI Search</div>
+            <div class="emerging-desc">Enterprise AI search across all your data.</div>
+            <div class="emerging-funding">$685 · 13-999</div>
+          </div>
+        </div>
+
+        <!-- Reka -->
+        <div class="emerging-card">
+          <div class="emerging-logo-wrap">
+            <div class="reka-logo">✕</div>
+          </div>
+          <div class="emerging-info">
+            <div class="emerging-name">Reka</div>
+            <div class="emerging-cat">AI Research</div>
+            <div class="emerging-desc">Building multimodal AI models</div>
+            <div class="emerging-funding">$1k · 1-100</div>
+          </div>
+        </div>
+
+        <!-- Hugging Face -->
+        <div class="emerging-card">
+          <div class="emerging-logo-wrap">
+            <div class="hf-logo">🤗</div>
+          </div>
+          <div class="emerging-info">
+            <div class="emerging-name">Hugging Face</div>
+            <div class="emerging-cat">AI Research</div>
+            <div class="emerging-desc">The AI community building the future.</div>
+            <div class="emerging-funding">$395 · 501-1K</div>
+          </div>
+        </div>
+
+        <!-- Mistral AI card 2 -->
+        <div class="emerging-card mistral-emerging-card">
+          <div class="emerging-logo-wrap">
+            <div class="mistral-em-logo">M|</div>
+          </div>
+          <div class="emerging-info">
+            <div class="emerging-name">Mistral AI</div>
+            <div class="emerging-cat">AI Research</div>
+            <div class="emerging-desc">Frontier AI models for every builder</div>
+            <div class="emerging-funding">$1055 · 10-100</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BROWSE BY CATEGORY -->
+    <section class="section">
+      <div class="section-header">
+        <div class="section-label">
+          <span class="section-num">4</span>
+          <span>Browse by Category</span>
+        </div>
+        <p class="section-desc">Find companies in the space that's right that you're building.</p>
+      </div>
+
+      <div class="category-grid">
+        <div class="cat-card">
+          <div class="cat-icon">🤖</div>
+          <div class="cat-name">AI Agents</div>
+          <div class="cat-count">1,265 companies</div>
+        </div>
+        <div class="cat-card">
+          <div class="cat-icon">💻</div>
+          <div class="cat-name">AI Coding</div>
+          <div class="cat-count">803 companies</div>
+        </div>
+        <div class="cat-card">
+          <div class="cat-icon">🔍</div>
+          <div class="cat-name">AI Search</div>
+          <div class="cat-count">334 companies</div>
+        </div>
+        <div class="cat-card">
+          <div class="cat-icon">🎬</div>
+          <div class="cat-name">AI Video</div>
+          <div class="cat-count">560 companies</div>
+        </div>
+        <div class="cat-card">
+          <div class="cat-icon">🎙️</div>
+          <div class="cat-name">AI Voice</div>
+          <div class="cat-count">485 companies</div>
+        </div>
+        <div class="cat-card">
+          <div class="cat-icon">🏗️</div>
+          <div class="cat-name">AI Infrastructure</div>
+          <div class="cat-count">870 companies</div>
+        </div>
+        <div class="cat-card">
+          <div class="cat-icon">🏥</div>
+          <div class="cat-name">Healthcare AI</div>
+          <div class="cat-count">487 companies</div>
+        </div>
+        <div class="cat-card">
+          <div class="cat-icon">🤖</div>
+          <div class="cat-name">Robotics</div>
+          <div class="cat-count">396 companies</div>
+        </div>
+        <div class="cat-nav-arrow">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M9 18l6-6-6-6" stroke="#374151" stroke-width="2" stroke-linecap="round"/></svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- THREE COLUMN SECTION: Breakout / Recently Funded / Startups to Watch -->
+    <section class="section three-col-section">
+      <!-- Breakout Companies -->
+      <div class="col-block">
+        <div class="col-header">
+          <span class="section-num">5</span>
+          <span>Breakout Companies</span>
+        </div>
+        <div class="col-list">
+          <div class="col-list-item">
+            <div class="cli-logo pika-sm">P</div>
+            <div class="cli-info">
+              <div class="cli-name">Pika</div>
+              <div class="cli-sub">Launched new I/O video model</div>
+            </div>
+          </div>
+          <div class="col-list-item">
+            <div class="cli-logo cognition-sm">C</div>
+            <div class="cli-info">
+              <div class="cli-name">Cognition</div>
+              <div class="cli-sub">Closed $170M Series B</div>
+            </div>
+          </div>
+          <div class="col-list-item">
+            <div class="cli-logo adopt-sm">A</div>
+            <div class="cli-info">
+              <div class="cli-name">Adopt</div>
+              <div class="cli-sub">Enterprise adoption surged 400%</div>
+            </div>
+          </div>
+        </div>
+        <a href="#" class="col-view-more">View all →</a>
+      </div>
+
+      <!-- Recently Funded -->
+      <div class="col-block">
+        <div class="col-header">
+          <span class="section-num">6</span>
+          <span>Recently Funded AI Startups</span>
+        </div>
+        <div class="col-list">
+          <div class="col-list-item">
+            <div class="cli-logo xai-sm">X</div>
+            <div class="cli-info">
+              <div class="cli-name">xAI</div>
+              <div class="cli-sub">$6B · May 20, 2025 · +6k</div>
+              <div class="cli-tag">+ Andreessen Horowitz</div>
+            </div>
+          </div>
+          <div class="col-list-item">
+            <div class="cli-logo mistral-sm">M</div>
+            <div class="cli-info">
+              <div class="cli-name">Mistral AI</div>
+              <div class="cli-sub">$1B · May 20, 2025 · +</div>
+              <div class="cli-tag">+ Microsoft</div>
+            </div>
+          </div>
+          <div class="col-list-item">
+            <div class="cli-logo mixtral-sm">M</div>
+            <div class="cli-info">
+              <div class="cli-name">Mistral</div>
+              <div class="cli-sub">$600M Series B · May 30, 2025 · + Lightspeed</div>
+            </div>
+          </div>
+        </div>
+        <a href="#" class="col-view-more">View all →</a>
+      </div>
+
+      <!-- Startups to Watch -->
+      <div class="col-block">
+        <div class="col-header">
+          <span class="section-num">7</span>
+          <span>Startups to Watch</span>
+        </div>
+        <div class="col-list">
+          <div class="col-list-item">
+            <div class="cli-logo doci-sm">D</div>
+            <div class="cli-info">
+              <div class="cli-name">Doci</div>
+              <div class="cli-sub">AI chips to keep an eye on high-performance</div>
+            </div>
+          </div>
+          <div class="col-list-item">
+            <div class="cli-logo typeface-sm">T</div>
+            <div class="cli-info">
+              <div class="cli-name">Typeface</div>
+              <div class="cli-sub">AI content marketing platform</div>
+            </div>
+          </div>
+          <div class="col-list-item">
+            <div class="cli-logo grancia-sm">G</div>
+            <div class="cli-info">
+              <div class="cli-name">Grancia</div>
+              <div class="cli-sub">AI fundraiser for teams.</div>
+            </div>
+          </div>
+        </div>
+        <a href="#" class="col-view-more">View all →</a>
+      </div>
+    </section>
+
+    <!-- AI UNICORNS -->
+    <section class="section unicorns-section">
+      <div class="unicorns-header">
+        <div class="section-label">
+          <span class="section-num">8</span>
+          <span>AI Unicorns</span>
+        </div>
+        <p class="section-desc">Private companies valued at $1B+.</p>
+      </div>
+
+      <div class="unicorns-scroll">
+        <div class="unicorn-card">
+          <div class="unicorn-logo openai-logo">
+            <svg width="28" height="28" viewBox="0 0 28 28" fill="none"><circle cx="14" cy="14" r="14" fill="#000"/><path d="M14 7a7 7 0 110 14A7 7 0 0114 7zm0 2a5 5 0 100 10A5 5 0 0014 9zm0 2a3 3 0 110 6 3 3 0 010-6z" fill="#fff" fill-rule="evenodd"/></svg>
+          </div>
+          <div class="unicorn-name">OpenAI</div>
+          <div class="unicorn-val">$3000+</div>
+        </div>
+        <div class="unicorn-card">
+          <div class="unicorn-logo anthropic-logo">A|</div>
+          <div class="unicorn-name">Anthropic</div>
+          <div class="unicorn-val">$18.4B</div>
+        </div>
+        <div class="unicorn-card">
+          <div class="unicorn-logo databricks-logo">
+            <svg width="28" height="28" viewBox="0 0 28 28" fill="none"><rect width="28" height="28" rx="6" fill="#FF3621"/><path d="M14 6l8 4.5v7L14 22l-8-4.5v-7L14 6z" fill="#fff" opacity="0.9"/></svg>
+          </div>
+          <div class="unicorn-name">Databricks</div>
+          <div class="unicorn-val">$43B</div>
+        </div>
+        <div class="unicorn-card">
+          <div class="unicorn-logo perplexity-logo-sm">
+            <svg width="28" height="28" viewBox="0 0 28 28" fill="none"><rect width="28" height="28" rx="14" fill="#1AADCE"/><path d="M10 14h8M14 10v8" stroke="#fff" stroke-width="2.5" stroke-linecap="round"/></svg>
+          </div>
+          <div class="unicorn-name">Perplexity</div>
+          <div class="unicorn-val">$8B</div>
+        </div>
+        <div class="unicorn-card">
+          <div class="unicorn-logo xai-logo">
+            <span style="font-weight:900;font-size:18px;color:#000;">X</span>
+          </div>
+          <div class="unicorn-name">xAI</div>
+          <div class="unicorn-val">$240</div>
+        </div>
+        <div class="unicorn-card">
+          <div class="unicorn-logo xai-logo">
+            <span style="font-weight:700;font-size:14px;color:#000;">xAI</span>
+          </div>
+          <div class="unicorn-name">xAI</div>
+          <div class="unicorn-val">$240</div>
+        </div>
+        <div class="unicorn-scroll-arrow">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M9 18l6-6-6-6" stroke="#374151" stroke-width="2" stroke-linecap="round"/></svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- FRONTIER AI LABS (DARK) -->
+    <section class="frontier-section">
+      <div class="frontier-inner">
+        <div class="frontier-header-row">
+          <div>
+            <div class="section-label light">
+              <span class="section-num">9</span>
+              <span>Frontier AI Labs</span>
+            </div>
+            <p class="section-desc light">Organizations advancing the state-of-the-art.</p>
+          </div>
+          <button class="frontier-arrow-btn">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M9 18l6-6-6-6" stroke="#fff" stroke-width="2" stroke-linecap="round"/></svg>
+          </button>
+        </div>
+        <div class="frontier-logos">
+          <div class="frontier-logo-item">
+            <svg width="32" height="32" viewBox="0 0 32 32" fill="none"><circle cx="16" cy="16" r="16" fill="#fff"/><path d="M16 8a8 8 0 110 16A8 8 0 0116 8zm0 2a6 6 0 100 12A6 6 0 0016 10zm0 2a4 4 0 110 8 4 4 0 010-8z" fill="#000" fill-rule="evenodd"/></svg>
+            <span>OpenAI</span>
+          </div>
+          <div class="frontier-logo-item">
+            <div class="fl-logo fl-anthropic">A|</div>
+            <span>Anthropic</span>
+          </div>
+          <div class="frontier-logo-item">
+            <div class="fl-logo fl-google">G</div>
+            <span>Google DeepMind</span>
+          </div>
+          <div class="frontier-logo-item">
+            <div class="fl-logo fl-xai">xAI</div>
+            <span>xAI</span>
+          </div>
+          <div class="frontier-logo-item">
+            <div class="fl-logo fl-meta">f</div>
+            <span>Meta AI</span>
+          </div>
+          <div class="frontier-logo-item">
+            <div class="fl-logo fl-ssi">SSI</div>
+            <span>SSI</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- OPEN SOURCE AI LEADERS (DARK) -->
+    <section class="opensource-section">
+      <div class="frontier-inner">
+        <div class="frontier-header-row">
+          <div>
+            <div class="section-label light">
+              <span class="section-num">10</span>
+              <span>Open Source AI Leaders</span>
+            </div>
+            <p class="section-desc light">Leading the open source movement.</p>
+          </div>
+          <button class="frontier-arrow-btn">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M9 18l6-6-6-6" stroke="#fff" stroke-width="2" stroke-linecap="round"/></svg>
+          </button>
+        </div>
+        <div class="frontier-logos">
+          <div class="frontier-logo-item">
+            <div class="fl-logo fl-hf">🤗</div>
+            <span>Hugging Face<br/><small>100k +</small></span>
+          </div>
+          <div class="frontier-logo-item">
+            <div class="fl-logo fl-mistral">M|</div>
+            <span>Mistral AI<br/><small>9k +</small></span>
+          </div>
+          <div class="frontier-logo-item">
+            <div class="fl-logo fl-ollama">O</div>
+            <span>Ollama<br/><small>—</small></span>
+          </div>
+          <div class="frontier-logo-item">
+            <div class="fl-logo fl-together">T</div>
+            <span>Together AI<br/><small>—</small></span>
+          </div>
+          <div class="frontier-logo-item">
+            <div class="fl-logo fl-databricks-sm">
+              <svg width="22" height="22" viewBox="0 0 22 22" fill="none"><rect width="22" height="22" rx="4" fill="#FF3621"/><path d="M11 4l6 3.5v5L11 16l-6-3.5v-5L11 4z" fill="#fff"/></svg>
+            </div>
+            <span>Databricks<br/><small>5k +</small></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CURATED COLLECTIONS -->
+    <section class="section">
+      <div class="section-header">
+        <div class="section-label">
+          <span class="section-num">11</span>
+          <span>Curated Collections</span>
+        </div>
+        <p class="section-desc">Collections for targeted discovery.</p>
+      </div>
+
+      <div class="collections-grid">
+        <div class="collection-card cc-openai">
+          <div class="cc-overlay"></div>
+          <div class="cc-content">
+            <div class="cc-title">OpenAI Alumni Startups</div>
+            <div class="cc-count">AI companies</div>
+          </div>
+        </div>
+        <div class="collection-card cc-yc">
+          <div class="cc-overlay"></div>
+          <div class="cc-content">
+            <div class="cc-title">YC AI Startups</div>
+            <div class="cc-count">295 companies</div>
+          </div>
+        </div>
+        <div class="collection-card cc-agents">
+          <div class="cc-overlay"></div>
+          <div class="cc-content">
+            <div class="cc-title">AI Agent Companies</div>
+            <div class="cc-count">101 companies</div>
+          </div>
+        </div>
+        <div class="collection-card cc-infra">
+          <div class="cc-overlay"></div>
+          <div class="cc-content">
+            <div class="cc-title">AI Infrastructure Leaders</div>
+            <div class="cc-count">72 companies</div>
+          </div>
+        </div>
+        <div class="collection-card cc-funded">
+          <div class="cc-overlay"></div>
+          <div class="cc-content">
+            <div class="cc-title">Most Funded AI Startups</div>
+            <div class="cc-count">100 companies</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- NEW ON GRAPHONE + EXPLORE ALL -->
+    <section class="section two-col-section bottom-two-col">
+      <!-- New on GraphOne -->
+      <div class="new-on-col">
+        <div class="section-header">
+          <div class="section-label">
+            <span class="section-num">12</span>
+            <span>New on GraphOne</span>
+          </div>
+          <p class="section-desc">Recently added companies.</p>
+          <a href="#" class="view-all">View all</a>
+        </div>
+
+        <div class="new-companies-grid">
+          <div class="new-company-item">
+            <div class="nc-logo nc-monogpt">M</div>
+            <div class="nc-name">Mono.GPT</div>
+            <div class="nc-cat">AI Finance</div>
+          </div>
+          <div class="new-company-item">
+            <div class="nc-logo nc-rira">R</div>
+            <div class="nc-name">Rira AI</div>
+            <div class="nc-cat">AI Video</div>
+          </div>
+          <div class="new-company-item">
+            <div class="nc-logo nc-character">C</div>
+            <div class="nc-name">CharacterB</div>
+            <div class="nc-cat">AI Chat</div>
+          </div>
+          <div class="new-company-item">
+            <div class="nc-logo nc-unity">U</div>
+            <div class="nc-name">Unity</div>
+            <div class="nc-cat">AI</div>
+          </div>
+          <div class="new-company-item">
+            <div class="nc-logo nc-palette">🎨</div>
+            <div class="nc-name">Palette</div>
+            <div class="nc-cat">AI Design</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Explore All Companies -->
+      <div class="explore-col">
+        <div class="section-header">
+          <div class="section-label">
+            <span class="section-num">13</span>
+            <span>Explore All Companies</span>
+          </div>
+          <p class="section-desc">Find, filter the right companies.</p>
+        </div>
+
+        <div class="explore-filters">
+          <select class="filter-select"><option>Company ▾</option></select>
+          <select class="filter-select"><option>Funding Stage ▾</option></select>
+          <select class="filter-select"><option>Country ▾</option></select>
+          <select class="filter-select"><option>Team Size ▾</option></select>
+          <select class="filter-select"><option>More filters ▾</option></select>
+        </div>
+
+        <div class="explore-sort-row">
+          <span class="sort-label">Sort by</span>
+          <select class="sort-select"><option>Trending ▾</option></select>
+          <div class="view-toggle">
+            <button class="vt-btn active">⊞</button>
+            <button class="vt-btn">≡</button>
+          </div>
+          <a href="#" class="explore-btn">Explore Companies →</a>
+        </div>
+        <div class="explore-count">55,000+ companies</div>
+
+        <div class="explore-company-list">
+          <div class="explore-company-row">
+            <div class="ecr-logo">C</div>
+            <div class="ecr-info">
+              <div class="ecr-name">Cursor</div>
+              <div class="ecr-cat">AI Coding · $105M</div>
+            </div>
+          </div>
+          <div class="explore-company-row">
+            <div class="ecr-logo">P</div>
+            <div class="ecr-info">
+              <div class="ecr-name">Perplexity</div>
+              <div class="ecr-cat">AI Search · $500M</div>
+            </div>
+          </div>
+          <div class="explore-company-row">
+            <div class="ecr-logo">M</div>
+            <div class="ecr-info">
+              <div class="ecr-name">Midjourney</div>
+              <div class="ecr-cat">AI Image · —</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER CTA BANNER -->
+  <section class="footer-cta">
+    <div class="footer-cta-inner">
+      <div class="footer-cta-icon">💡</div>
+      <div class="footer-cta-text">
+        <strong>Be the first to discover what's next in AI</strong>
+        <span>Join thousands of builders, investors and researchers.</span>
+      </div>
+      <div class="footer-cta-form">
+        <input type="email" placeholder="Enter your email" class="footer-email-input" />
+        <button class="footer-cta-btn">Get updates</button>
+      </div>
+    </div>
+  </section>
+
+</body>
+</html>

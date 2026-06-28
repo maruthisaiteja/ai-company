@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Log in – Graphone</title>
+  <meta name="description" content="Log in to Graphone and discover the world's most innovative AI companies." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="auth.css" />
+</head>
+<body class="auth-body">
+
+  <!-- LEFT PANEL -->
+  <div class="auth-left">
+    <div class="auth-left-inner">
+
+      <!-- Logo -->
+      <a href="index.html" class="auth-logo">
+        <div class="auth-logo-icon">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+            <rect width="24" height="24" rx="6" fill="#fff"/>
+            <path d="M7 17V9.5L12 7l5 2.5V17" stroke="#F04E23" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle cx="12" cy="13" r="2" fill="#F04E23"/>
+          </svg>
+        </div>
+        <span class="auth-logo-text">graphone</span>
+      </a>
+
+      <!-- Floating Stats Cards -->
+      <div class="left-hero">
+        <div class="left-headline">
+          <h2>The world's most innovative AI companies, all in one place.</h2>
+          <p>Join 50,000+ builders, investors, and researchers who use Graphone every day.</p>
+        </div>
+
+        <!-- Animated floating cards -->
+        <div class="floating-cards">
+          <div class="float-card fc-1">
+            <div class="fc-icon" style="background:#FEF2EE;">🚀</div>
+            <div class="fc-info">
+              <div class="fc-title">55,000+ Companies</div>
+              <div class="fc-sub">Tracked in real-time</div>
+            </div>
+          </div>
+          <div class="float-card fc-2">
+            <div class="fc-icon" style="background:#EDE9FE;">🦄</div>
+            <div class="fc-info">
+              <div class="fc-title">$2.4T Raised</div>
+              <div class="fc-sub">Total AI funding</div>
+            </div>
+          </div>
+          <div class="float-card fc-3">
+            <div class="fc-icon" style="background:#ECFDF5;">📈</div>
+            <div class="fc-info">
+              <div class="fc-title">1,200+ Investors</div>
+              <div class="fc-sub">Active in AI space</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Trending bar -->
+        <div class="trending-pill-row">
+          <div class="t-pill">🔥 Cursor</div>
+          <div class="t-pill">⚡ Perplexity</div>
+          <div class="t-pill">✨ Midjourney</div>
+          <div class="t-pill">🤖 OpenAI</div>
+        </div>
+      </div>
+
+      <!-- Bottom testimonial -->
+      <div class="auth-testimonial">
+        <div class="testimonial-avatar-row">
+          <div class="ta" style="background:linear-gradient(135deg,#F43F5E,#E11D48)">S</div>
+          <div class="ta" style="background:linear-gradient(135deg,#8B5CF6,#7C3AED)">M</div>
+          <div class="ta" style="background:linear-gradient(135deg,#0EA5E9,#0284C7)">J</div>
+          <div class="ta" style="background:linear-gradient(135deg,#10B981,#059669)">A</div>
+          <div class="ta-more">+46k</div>
+        </div>
+        <p class="testimonial-text">"Graphone is the best resource for anyone tracking the AI ecosystem. It's become my daily tool."</p>
+        <div class="testimonial-author">— Sarah K., VC Analyst at Sequoia</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- RIGHT PANEL -->
+  <div class="auth-right">
+    <div class="auth-form-wrap">
+
+      <!-- Top link -->
+      <div class="auth-top-link">
+        Don't have an account? <a href="signup.html" class="auth-switch-link">Sign up free →</a>
+      </div>
+
+      <div class="auth-form-card">
+        <div class="auth-form-header">
+          <h1 class="auth-title">Welcome back</h1>
+          <p class="auth-subtitle">Log in to your Graphone account</p>
+        </div>
+
+        <!-- Social Login -->
+        <div class="social-btns">
+          <button class="social-btn" id="google-login-btn">
+            <svg width="18" height="18" viewBox="0 0 48 48"><path fill="#FFC107" d="M43.6 20.1H42V20H24v8h11.3C33.7 32.6 29.3 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.8 1.1 7.9 3l5.7-5.7C34.4 6.5 29.5 4 24 4 12.9 4 4 12.9 4 24s8.9 20 20 20 20-8.9 20-20c0-1.3-.1-2.6-.4-3.9z"/><path fill="#FF3D00" d="m6.3 14.7 6.6 4.8C14.5 15.8 18.9 12 24 12c3.1 0 5.8 1.1 7.9 3l5.7-5.7C34.4 6.5 29.5 4 24 4 16.3 4 9.7 8.4 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.4 35.3 26.8 36 24 36c-5.3 0-9.7-3.4-11.3-8l-6.6 5.1C9.5 39.4 16.2 44 24 44z"/><path fill="#1976D2" d="M43.6 20.1H42V20H24v8h11.3c-.8 2.2-2.2 4.1-4.1 5.5l6.2 5.2C37 36.9 44 32 44 24c0-1.3-.1-2.6-.4-3.9z"/></svg>
+            Continue with Google
+          </button>
+          <button class="social-btn" id="github-login-btn">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.44 9.8 8.2 11.38.6.11.82-.26.82-.58v-2.03c-3.34.73-4.04-1.61-4.04-1.61-.54-1.38-1.33-1.75-1.33-1.75-1.09-.74.08-.73.08-.73 1.2.09 1.84 1.24 1.84 1.24 1.07 1.83 2.8 1.3 3.49 1 .11-.78.42-1.3.76-1.6-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.12-.3-.54-1.52.12-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 3-.4c1.02 0 2.04.14 3 .4 2.28-1.55 3.29-1.23 3.29-1.23.66 1.66.24 2.88.12 3.18.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.63-5.48 5.92.43.37.81 1.1.81 2.22v3.29c0 .32.21.7.82.58C20.56 21.8 24 17.3 24 12 24 5.37 18.63 0 12 0z"/></svg>
+            Continue with GitHub
+          </button>
+        </div>
+
+        <div class="auth-divider">
+          <span>or continue with email</span>
+        </div>
+
+        <!-- Form -->
+        <form class="auth-form" id="login-form" novalidate>
+          <div class="form-group">
+            <label class="form-label" for="login-email">Email address</label>
+            <div class="input-wrap">
+              <svg class="input-icon" width="16" height="16" viewBox="0 0 24 24" fill="none"><rect x="2" y="4" width="20" height="16" rx="3" stroke="#9CA3AF" stroke-width="1.8"/><path d="M2 7l10 7 10-7" stroke="#9CA3AF" stroke-width="1.8" stroke-linecap="round"/></svg>
+              <input type="email" id="login-email" class="form-input" placeholder="you@example.com" autocomplete="email" />
+            </div>
+            <span class="field-error" id="email-error"></span>
+          </div>
+
+          <div class="form-group">
+            <div class="label-row">
+              <label class="form-label" for="login-password">Password</label>
+              <a href="#" class="forgot-link">Forgot password?</a>
+            </div>
+            <div class="input-wrap">
+              <svg class="input-icon" width="16" height="16" viewBox="0 0 24 24" fill="none"><rect x="3" y="11" width="18" height="11" rx="2" stroke="#9CA3AF" stroke-width="1.8"/><path d="M7 11V7a5 5 0 0 1 10 0v4" stroke="#9CA3AF" stroke-width="1.8" stroke-linecap="round"/></svg>
+              <input type="password" id="login-password" class="form-input" placeholder="Enter your password" autocomplete="current-password" />
+              <button type="button" class="toggle-password" aria-label="Toggle password visibility">
+                <svg class="eye-icon" width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M1 12C1 12 5 4 12 4s11 8 11 8-4 8-11 8S1 12 1 12z" stroke="#9CA3AF" stroke-width="1.8"/><circle cx="12" cy="12" r="3" stroke="#9CA3AF" stroke-width="1.8"/></svg>
+              </button>
+            </div>
+            <span class="field-error" id="pass-error"></span>
+          </div>
+
+          <div class="form-remember">
+            <label class="checkbox-label">
+              <input type="checkbox" class="checkbox-input" id="remember-me" />
+              <span class="checkbox-custom"></span>
+              <span class="checkbox-text">Remember me for 30 days</span>
+            </label>
+          </div>
+
+          <button type="submit" class="auth-submit-btn" id="login-submit">
+            <span class="btn-text">Log in to Graphone</span>
+            <span class="btn-spinner" style="display:none;">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" class="spinner-svg"><circle cx="12" cy="12" r="10" stroke="rgba(255,255,255,0.3)" stroke-width="3"/><path d="M12 2a10 10 0 0 1 10 10" stroke="#fff" stroke-width="3" stroke-linecap="round"/></svg>
+            </span>
+          </button>
+        </form>
+
+        <div class="auth-footer-note">
+          By continuing, you agree to Graphone's
+          <a href="#">Terms of Service</a> and <a href="#">Privacy Policy</a>.
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <script src="auth.js"></script>
+</body>
+</html>
